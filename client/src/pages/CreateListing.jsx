@@ -25,7 +25,7 @@ export default function CreateListing() {
   const [uploading, setUploading] = useState(false);
   const [creating, setCreating] = useState(false);
   const MAX_IMAGE_SIZE = 2 * 1024 * 1024; // 2MB
-  console.log(formData);
+  //console.log(formData);
 
   const handleImageSubmit = () => {
     if (!files || files.length === 0) {
